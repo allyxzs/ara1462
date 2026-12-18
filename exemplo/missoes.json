@@ -1,0 +1,130 @@
+{
+  "missions": [
+    {
+      "name": "Terra",
+      "agency": "NASA",
+      "variable": "land",
+      "orbit": "sun-synchronous",
+      "altitude_km": 705,
+      "revisit_days": 16,
+      "launch_year": 1999
+    },
+    {
+      "name": "Aqua",
+      "agency": "NASA",
+      "variable": "atmosphere",
+      "orbit": "sun-synchronous",
+      "altitude_km": 705,
+      "revisit_days": 16,
+      "launch_year": 2002
+    },
+    {
+      "name": "SMOS",
+      "agency": "ESA",
+      "variable": "soil",
+      "orbit": "sun-synchronous",
+      "altitude_km": 758,
+      "revisit_days": 3,
+      "launch_year": 2009
+    },
+    {
+      "name": "CryoSat-2",
+      "agency": "ESA",
+      "variable": "ice",
+      "orbit": "sun-synchronous",
+      "altitude_km": 717,
+      "revisit_days": 369,
+      "launch_year": 2010
+    },
+    {
+      "name": "Landsat 8",
+      "agency": "NASA",
+      "variable": "land",
+      "orbit": "sun-synchronous",
+      "altitude_km": 705,
+      "revisit_days": 16,
+      "launch_year": 2013
+    },
+    {
+      "name": "Sentinel-1",
+      "agency": "ESA",
+      "variable": "land",
+      "orbit": "sun-synchronous",
+      "altitude_km": 693,
+      "revisit_days": 12,
+      "launch_year": 2014
+    },
+    {
+      "name": "Sentinel-2",
+      "agency": "ESA",
+      "variable": "land",
+      "orbit": "sun-synchronous",
+      "altitude_km": 786,
+      "revisit_days": 5,
+      "launch_year": 2015
+    },
+    {
+      "name": "Sentinel-3",
+      "agency": "ESA",
+      "variable": "ocean",
+      "orbit": "sun-synchronous",
+      "altitude_km": 815,
+      "revisit_days": 27,
+      "launch_year": 2016
+    },
+    {
+      "name": "GOES-16",
+      "agency": "NOAA",
+      "variable": "weather",
+      "orbit": "geostationary",
+      "altitude_km": 35786,
+      "revisit_days": 0.01,
+      "launch_year": 2016
+    },
+    {
+      "name": "Himawari-9",
+      "agency": "JMA",
+      "variable": "weather",
+      "orbit": "geostationary",
+      "altitude_km": 35786,
+      "revisit_days": 0.01,
+      "launch_year": 2016
+    },
+    {
+      "name": "ICESat-2",
+      "agency": "NASA",
+      "variable": "ice",
+      "orbit": "low Earth",
+      "altitude_km": 496,
+      "revisit_days": 91,
+      "launch_year": 2018
+    },
+    {
+      "name": "GRACE-FO",
+      "agency": "NASA",
+      "variable": "gravity",
+      "orbit": "low Earth",
+      "altitude_km": 490,
+      "revisit_days": 30,
+      "launch_year": 2018
+    },
+    {
+      "name": "Sentinel-6",
+      "agency": "ESA",
+      "variable": "ocean",
+      "orbit": "low Earth",
+      "altitude_km": 1336,
+      "revisit_days": 10,
+      "launch_year": 2020
+    },
+    {
+      "name": "Landsat 9",
+      "agency": "NASA",
+      "variable": "land",
+      "orbit": "sun-synchronous",
+      "altitude_km": 705,
+      "revisit_days": 16,
+      "launch_year": 2021
+    }
+  ]
+}
